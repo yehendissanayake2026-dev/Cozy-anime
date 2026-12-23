@@ -1,0 +1,6 @@
+{
+  "name": "Parcel Post",
+  "description": "A cozy 3D miniature planet mail-delivery game powered by Three.js WebGPU and TSL node shaders.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

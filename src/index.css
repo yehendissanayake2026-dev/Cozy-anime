@@ -1,0 +1,92 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'DM Sans', system-ui, -apple-system, sans-serif;
+    --font-body: 'DM Sans', system-ui, -apple-system, sans-serif;
+    --ink: #1c2328;
+    --ink-muted: #4b585e;
+    --paper: #f7f6f0;
+    --paper-edge: #1c2328;
+    --stamp-red: #df6b3c;
+    --stamp-red-hover: #c5582d;
+    --stamp-teal: #50b494;
+    --stamp-gold: #dba041;
+  }
+
+  html,
+  body,
+  #root {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    background-color: #77d2c6;
+    color: var(--ink);
+    font-family: var(--font-body);
+    user-select: none;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@layer components {
+  .comic-card {
+    background-color: #f7f6f0;
+    border: 2.5px solid #1c2328;
+    box-shadow: 3px 3px 0px #1c2328;
+  }
+
+  .comic-btn {
+    border: 2.5px solid #1c2328;
+    box-shadow: 2.5px 2.5px 0px #1c2328;
+    transition: transform 110ms ease, background-color 110ms ease, box-shadow 110ms ease;
+  }
+
+  .comic-btn:hover {
+    transform: translate(-1px, -1px);
+    box-shadow: 3.5px 3.5px 0px #1c2328;
+  }
+
+  .comic-btn:active {
+    transform: translate(1.5px, 1.5px);
+    box-shadow: 1px 1px 0px #1c2328;
+  }
+}
+
+.touch-controls {
+  display: none;
+}
+
+.mobile-hint {
+  display: none;
+}
+
+@media (max-width: 768px), (pointer: coarse) {
+  .touch-controls {
+    display: flex;
+  }
+
+  .desktop-hint {
+    display: none;
+  }
+
+  .mobile-hint {
+    display: block;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
